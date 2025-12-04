@@ -65,11 +65,33 @@ def generate_image(
 
 # Example prompts
 examples = [
-    ["Young Chinese woman in red Hanfu, intricate embroidery. Impeccable makeup, red floral forehead pattern. Elaborate high bun, golden phoenix headdress, red flowers, beads. Holds round folding fan with lady, trees, bird. Neon lightning-bolt lamp, bright yellow glow, above extended left palm. Soft-lit outdoor night background, silhouetted tiered pagoda, blurred colorful distant lights."],
-    ["A majestic dragon soaring through clouds at sunset, scales shimmering with iridescent colors, detailed fantasy art style"],
-    ["Cozy coffee shop interior, warm lighting, rain on windows, plants on shelves, vintage aesthetic, photorealistic"],
-    ["Astronaut riding a horse on Mars, cinematic lighting, sci-fi concept art, highly detailed"],
-    ["Portrait of a wise old wizard with a long white beard, holding a glowing crystal staff, magical forest background"],
+    [
+        "Young Chinese woman in red Hanfu, intricate embroidery. Impeccable makeup, red floral forehead pattern. "
+        "Elaborate high bun, golden phoenix headdress, red flowers, beads. Holds round folding fan with lady, trees, "
+        "bird. Neon lightning-bolt lamp, bright yellow glow, above extended left palm. Soft-lit outdoor night "
+        "background, silhouetted tiered pagoda, blurred colorful distant lights."
+    ],
+    [
+        "A majestic dragon soaring through clouds at sunset, scales shimmering with iridescent colors, detailed fantasy art style"
+    ],
+    [
+        "Cozy coffee shop interior, warm lighting, rain on windows, plants on shelves, vintage aesthetic, photorealistic"
+    ],
+    [
+        "Astronaut riding a horse on Mars, cinematic lighting, sci-fi concept art, highly detailed"
+    ],
+    [
+        "Portrait of a wise old wizard with a long white beard, holding a glowing crystal staff, magical forest background"
+    ],
+    [
+        "Cyberpunk street at night in Shanghai, neon signs in Chinese characters, wet reflective pavement, people with futuristic outfits, cinematic, 4k"
+    ],
+    [
+        "Ultra detailed snowy mountain landscape at sunrise, low clouds in the valley, warm golden light, photorealistic"
+    ],
+    [
+        "Studio portrait of a tabby cat wearing round glasses and a tiny sweater, softbox lighting, shallow depth of field"
+    ],
 ]
 
 # Build the Gradio interface
